@@ -1,0 +1,31 @@
+Click [here](http://bit.ly/cvs1086) to download the latest stable release of Comic Vine Scraper (version 1.0.86, released November 11, 2014).
+
+<!--
+Click [http://bit.ly/1gDyMdb here] to download the latest STABLE release of Comic Vine Scraper (version 1.0.64, released May 1, 2013).
+
+Click [http://bit.ly/1aeosmx here] to download the latest UNSTABLE release of Comic Vine Scraper (version 1.0.67, released May 27, 2013).
+
+The stable release is recommended for most users.  The unstable release is meant for testers and users who don"t mind [http://code.google.com/p/comic-vine-scraper/issues/list reporting bugs].
+-->
+
+Click [here](https://code.google.com/p/comic-vine-scraper/wiki/PreviousVersions) to download older releases of Comic Vine Scraper (get updates via [RSS](http://pipes.yahoo.com/pipes/pipe.run?_id=752f46ca28c9c3236ebb484bb869c5bb&_render=rss)).
+
+<BR/>
+
+## INSTALLATION ##
+
+Make sure you have the latest version of [ComicRack](http://comicrack.cyolito.com/downloads/comicrack) installed **before** you begin!
+
+  1. Download and save the latest Comic Vine Scraper '.crplugin' file (see above).
+  1. Close ComicRack if it is running.
+  1. Double-click on the downloaded '.crplugin' file.
+
+OR
+
+  1. Download and save the latest Comic Vine Scraper '.crplugin' file.
+  1. Close and Restart ComicRack.
+  1. Use the menu to go to _Edit_ -> _Preferences..._ -> _Scripts_
+  1. In the _Script Packages_ section, click on _Install_
+  1. Choose the '.crplugin' file that you downloaded, then click _OK_.
+
+The steps for updating to a new version of Comic Vine Scraper are the same as the steps for doing a fresh installation.  You do not need to uninstall the older version before installing the newer version.
