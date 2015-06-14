@@ -1,4 +1,4 @@
-1. [Downloading & Installation](https://github.com/cbanack/comic-vine-scraper/wiki/Download-and-Installation)
+1. [Download & Install](https://github.com/cbanack/comic-vine-scraper/wiki/Download-and-Installation)
 1. [Scraping Comics](https://github.com/cbanack/comic-vine-scraper/wiki/Scraping-Comics)
 1. [Advanced Settings](https://github.com/cbanack/comic-vine-scraper/wiki/Advanced-Settings)
 1. [CVINFO and CVDB tags](https://github.com/cbanack/comic-vine-scraper/wiki/CVINFO-and-CVDB-tags)
