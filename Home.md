@@ -8,9 +8,9 @@
 1. [Changelog & Old Releases](https://github.com/cbanack/comic-vine-scraper/wiki/Change-History)
 1. [Project Credits](https://github.com/cbanack/comic-vine-scraper/wiki/Credits)
 1. [Support this Project](https://github.com/cbanack/comic-vine-scraper/wiki/Support-the-Project)
-
+<BR/>
 ***
-
+<BR/>
 ![Main dialog that shows you the comic that you are scraping.](http://i.imgur.com/hKbvJ5r.png)
 
 <BR/>
