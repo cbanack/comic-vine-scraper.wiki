@@ -1,5 +1,5 @@
 
-Note: you can use [this RSS feed](http://pipes.yahoo.com/pipes/pipe.run?_id=752f46ca28c9c3236ebb484bb869c5bb&_render=rss) to be notified when new versions of Comic Vine Scraper are available.
+Note: new versions of Comic Vine Scraper are announced on [this RSS feed](http://pipes.yahoo.com/pipes/pipe.run?_id=752f46ca28c9c3236ebb484bb869c5bb&_render=rss) and in [this forum thread](http://comicrack.cyolito.com/user-forum/32-news-and-announcements/33534-comic-vine-scraper).
 
 ---
 
