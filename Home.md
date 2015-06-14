@@ -9,15 +9,16 @@
 1. [Project Credits](https://github.com/cbanack/comic-vine-scraper/wiki/Credits)
 1. [Support this Project](https://github.com/cbanack/comic-vine-scraper/wiki/Support-the-Project)
 
+***
 <BR/>
-Here's what Comic Vine Scraper looks like in action:
+Here's what Comic Vine Scraper looks like:
 
 ![Main dialog that shows you the comic that you are scraping.](http://i.imgur.com/hKbvJ5r.png)
-
+<BR/>
 ![Dialog where you choose which series from Comic Vine matches your comic.](http://i.imgur.com/QLR4dOI.png)
-
+<BR/>
 ![The 'Details' panel of the settings dialog.](http://i.imgur.com/uY3w2cO.png)
-
+<BR/>
 ![The 'Behaviour' panel of the settings dialog.](http://i.imgur.com/dUsCnNG.png)
-
+<BR/>
 ![The 'Data' panel of the settings dialog.](http://i.imgur.com/72Nfks0.png)
