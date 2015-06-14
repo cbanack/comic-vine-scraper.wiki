@@ -1,2 +1,8 @@
-Bob
-Cory
+1. [Downloading & Installation](https://github.com/cbanack/comic-vine-scraper/wiki/Download-and-Installation)
+1. [Scraping Comics](https://github.com/cbanack/comic-vine-scraper/wiki/Scraping-Comics)
+1. [Advanced Settings](https://github.com/cbanack/comic-vine-scraper/wiki/Advanced-Settings)
+1. [CVINFO and CVDB tags](https://github.com/cbanack/comic-vine-scraper/wiki/CVINFO-and-CVDB-tags)
+1. [Additional Help](https://github.com/cbanack/comic-vine-scraper/wiki/Additional-Help)
+1. [Changelog & Old Releases](https://github.com/cbanack/comic-vine-scraper/wiki/Change-History)
+1. [Credits](https://github.com/cbanack/comic-vine-scraper/wiki/Credits)
+1. [Support this Project](https://github.com/cbanack/comic-vine-scraper/wiki/Support-the-Project)
