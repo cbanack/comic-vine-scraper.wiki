@@ -1,6 +1,6 @@
 <BR/>**DOWNLOAD**
 
-Click **[here](http://bit.ly/cvs1088)** for the latest stable release of Comic Vine Scraper (ver 1.0.87, 13-JUN-2015).
+Click **[here](http://bit.ly/cvs1088)** for the latest stable release of Comic Vine Scraper (ver 1.0.88, 14-JUN-2015).
 
 <!--
 Click **[http://bit.ly/1gDyMdb here]** to download the latest STABLE release of Comic Vine Scraper (version 1.0.64, released May 1, 2013).
