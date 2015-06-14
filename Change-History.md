@@ -1,5 +1,10 @@
 
 Note: there is no automatic updater for Comic Vine Scraper.  New downloadable releases are announced on [this RSS feed](http://pipes.yahoo.com/pipes/pipe.run?_id=752f46ca28c9c3236ebb484bb869c5bb&_render=rss) and in [this forum thread](http://comicrack.cyolito.com/user-forum/32-news-and-announcements/33534-comic-vine-scraper).
+---
+
+[ComicVineScraper-1.0.88.plugin](http://bit.ly/cvs1088)
+  * released June 14, 2015 (see all changes [here](https://github.com/cbanack/comic-vine-scraper/issues?utf8=%E2%9C%93&q=milestone%3A1.0.88))
+  * fixed problem where scraper crashed on issue 0 of any series (see issue [411](https://github.com/cbanack/comic-vine-scraper/issues/411))
 
 ---
 
