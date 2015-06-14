@@ -1,4 +1,4 @@
-**Comic Vine Scraper** is an add-on script for [ComicRack](http://comicrack.cyolito.com/) that lets you 'scrape' (copy) details from the [Comic Vine](http://www.comicvine.com/) database into your comic book files and into your ComicRack database.  You can use it to scrape a large amount of extra information, including titles, ratings, characters, teams, plot summaries, writers, letterers, cover artists, publication dates, and much more.
+**Comic Vine Scraper** is an add-on program for [ComicRack](http://comicrack.cyolito.com/) that lets you 'scrape' (copy) details from the [Comic Vine](http://www.comicvine.com/) database into your comic book files and into your ComicRack database.  You can use it to scrape a large amount of extra information, including titles, ratings, characters, teams, plot summaries, writers, letterers, cover artists, publication dates, and much more.
 
 1. [Downloading & Installation](https://github.com/cbanack/comic-vine-scraper/wiki/Download-and-Installation)
 1. [Scraping Comics](https://github.com/cbanack/comic-vine-scraper/wiki/Scraping-Comics)
@@ -9,6 +9,8 @@
 1. [Project Credits](https://github.com/cbanack/comic-vine-scraper/wiki/Credits)
 1. [Support this Project](https://github.com/cbanack/comic-vine-scraper/wiki/Support-the-Project)
 
+
+The following screen shots show Comic Vine Scraper in action:
 
 ![Main dialog that shows you the comic that you are scraping.](http://i.imgur.com/hKbvJ5r.png)
 
