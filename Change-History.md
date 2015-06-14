@@ -4,7 +4,7 @@ Note: there is no automatic updater for Comic Vine Scraper.  New downloadable re
 ---
 
 [ComicVineScraper-1.0.87.plugin](http://bit.ly/cvs1087)
-  * released June 13, 2015 (see all changes [here](https://github.com/cbanack/comic-vine-scraper/milestones/1.0.87))
+  * released June 13, 2015 (see all changes [here](https://github.com/cbanack/comic-vine-scraper/issues?utf8=%E2%9C%93&q=milestone%3A1.0.87))
   * fixed problem where some books with leading zeroes didn't display the right cover (see issue [403](https://github.com/cbanack/comic-vine-scraper/issues/403))
   * added << and >> buttons to main comic dialog, so you can jump to the first or last page quickly (see issue  [405](https://github.com/cbanack/comic-vine-scraper/issues/405))
   * the [SCRAPE_DELAY](https://github.com/cbanack/comic-vine-scraper/wiki/Advanced-Settings#scrape_delay), when used, is no longer applied to any manual lookups that are required at the end of the scraping session (see issue [409](https://github.com/cbanack/comic-vine-scraper/issues/409))
