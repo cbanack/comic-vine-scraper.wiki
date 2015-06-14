@@ -10,9 +10,9 @@
 1. [Support this Project](https://github.com/cbanack/comic-vine-scraper/wiki/Support-the-Project)
 
 ***
-<BR/>
 
 ![Main dialog that shows you the comic that you are scraping.](http://i.imgur.com/hKbvJ5r.png)
+
 <BR/>
 
 ![Dialog where you choose which series from Comic Vine matches your comic.](http://i.imgur.com/QLR4dOI.png)
