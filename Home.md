@@ -9,8 +9,8 @@
 1. [Project Credits](https://github.com/cbanack/comic-vine-scraper/wiki/Credits)
 1. [Support this Project](https://github.com/cbanack/comic-vine-scraper/wiki/Support-the-Project)
 
-
-The following screen shots show Comic Vine Scraper in action:
+<BR/>
+Here's what Comic Vine Scraper looks like in action:
 
 ![Main dialog that shows you the comic that you are scraping.](http://i.imgur.com/hKbvJ5r.png)
 
