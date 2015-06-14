@@ -4,5 +4,5 @@
 1. [CVINFO and CVDB tags](https://github.com/cbanack/comic-vine-scraper/wiki/CVINFO-and-CVDB-tags)
 1. [Additional Help & Bugs](https://github.com/cbanack/comic-vine-scraper/wiki/Additional-Help)
 1. [Changelog & Old Releases](https://github.com/cbanack/comic-vine-scraper/wiki/Change-History)
-1. [Credits](https://github.com/cbanack/comic-vine-scraper/wiki/Credits)
+1. [Project Credits](https://github.com/cbanack/comic-vine-scraper/wiki/Credits)
 1. [Support this Project](https://github.com/cbanack/comic-vine-scraper/wiki/Support-the-Project)
