@@ -10,7 +10,7 @@ Click **[http://bit.ly/1aeosmx here]** to download the latest UNSTABLE release o
 The stable release is recommended for most users.  The unstable release is meant for testers and users who don"t mind [http://code.google.com/p/comic-vine-scraper/issues/list reporting bugs].
 -->
 
-Click **[here](https://github.com/cbanack/comic-vine-scraper/wiki/Change-History)** to download older releases of Comic Vine Scraper (get updates via [RSS](http://pipes.yahoo.com/pipes/pipe.run?_id=752f46ca28c9c3236ebb484bb869c5bb&_render=rss)).
+Click **[here](https://github.com/cbanack/comic-vine-scraper/wiki/Change-History)** to download older releases of Comic Vine Scraper (updates via [Atom/RSS](http://github.com/cbanack/comic-vine-scraper/releases.atom)).
 
 <BR/>**INSTALLATION**
 
