@@ -10,7 +10,7 @@ Click **[http://bit.ly/1aeosmx here]** to download the latest UNSTABLE release o
 The stable release is recommended for most users.  The unstable release is meant for testers and users who don"t mind [http://code.google.com/p/comic-vine-scraper/issues/list reporting bugs].
 -->
 
-Click **[here](https://github.com/cbanack/comic-vine-scraper/releases)** to download older releases. Get notified of new releases via [ATOM feed](http://cvs.xanatos.ca/releases.atom) or [IFTTT](https://ifttt.com/recipes/301320-comic-vine-scraper-release-notification).
+Click **[here](https://github.com/cbanack/comic-vine-scraper/releases)** to download older releases. Get notified of updates via [ATOM feed](http://cvs.xanatos.ca/releases.atom) or [IFTTT](https://ifttt.com/recipes/301320-comic-vine-scraper-release-notification).
 
 <BR/>**INSTALLATION**
 
