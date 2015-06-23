@@ -1,16 +1,10 @@
 <BR/>**DOWNLOAD**
 
-Click **[here](http://bit.ly/cvs1088)** for the latest stable release of Comic Vine Scraper (ver 1.0.88, 14-JUN-2015).
+Click **[here](https://github.com/cbanack/comic-vine-scraper/releases/latest)** for the latest stable release of Comic Vine Scraper.
 
-<!--
-Click **[http://bit.ly/1gDyMdb here]** to download the latest STABLE release of Comic Vine Scraper (version 1.0.64, released May 1, 2013).
+Click **[here](https://github.com/cbanack/comic-vine-scraper/releases)** to download older releases. 
 
-Click **[http://bit.ly/1aeosmx here]** to download the latest UNSTABLE release of Comic Vine Scraper (version 1.0.67, released May 27, 2013).
-
-The stable release is recommended for most users.  The unstable release is meant for testers and users who don"t mind [http://code.google.com/p/comic-vine-scraper/issues/list reporting bugs].
--->
-
-Click **[here](https://github.com/cbanack/comic-vine-scraper/releases)** to download older releases. Get notified of updates via [ATOM feed](http://cvs.xanatos.ca/releases.atom) or [IFTTT](https://ifttt.com/recipes/301320-comic-vine-scraper-release-notification).
+Get notified of new releases via [ATOM feed](http://cvs.xanatos.ca/releases.atom) or [IFTTT](https://ifttt.com/recipes/301320-comic-vine-scraper-release-notification).
 
 <BR/>**INSTALLATION**
 
