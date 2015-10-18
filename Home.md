@@ -1,4 +1,4 @@
-**Please note: the Comic Vine Scraper project has been shut down.**
+**Please note: the Comic Vine Scraper project is no longer under active development.**
 
 See [here](https://github.com/cbanack/comic-vine-scraper) for more details.
 
