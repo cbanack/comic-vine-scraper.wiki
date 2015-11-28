@@ -139,15 +139,6 @@ SCRAPE_DELAY=30
 WARNING: setting this value will make Comic Vine Scraper seem very slow and unresponsive.  Use this feature are your own risk!
 
 ***
-### SCRAPE\_RATING ###
-
-Older versions of Comic Vine Scraper used to scrape a piece of metadata called the "Rating" from the Comic Vine website.  If you still want to scrape the Rating, you can re-enable this feature:
-```
-SCRAPE_RATING=TRUE
-```
-WARNING: scraping the Rating causes Comic Vine Scraper connect to the Comic Vine website more often, which can make it run very slowly and use up your Comic Vine access limit more quickly.  Enable this feature at your own risk!
-
-***
 ### SHOW\_COVERS ###
 
 Use this to turn off issue cover art while scraping.  For slower internet connections, this may speed up scraping.
