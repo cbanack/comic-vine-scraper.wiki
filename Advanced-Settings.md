@@ -136,7 +136,7 @@ You can force Comic Vine Scraper to pause for a certain number of seconds betwee
 ```
 SCRAPE_DELAY=30
 ```
-WARNING: setting this value will make Comic Vine Scraper seem very slow and unresponsive.  Use this feature are your own risk!
+WARNING: setting this value will make Comic Vine Scraper seem very slow and unresponsive.  Use this feature at your own risk!
 
 ***
 ### SHOW\_COVERS ###
