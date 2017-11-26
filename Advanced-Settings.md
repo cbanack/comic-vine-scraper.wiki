@@ -87,7 +87,7 @@ IGNORE_SEARCHTERM=covers
 
 Use this to define your own imprint publishers in cases where the default Comic Vine Scraper imprints are not to your liking.  This instruction allows you to define a new imprint or override an existing one.  You can also use the IMPRINT instruction more than once if you want to create multiple imprints.
 
-For example, if your want the scraper to treat 'Panini' as an imprint of 'Marvel', you can add the line:
+For example, if you want the scraper to treat 'Panini' as an imprint of 'Marvel', you can add the line:
 ```
 IMPRINT=Panini => Marvel
 ```
