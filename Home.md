@@ -1,4 +1,4 @@
-**Please see [here](https://github.com/cbanack/comic-vine-scraper) for details about the current status of this project**.
+**Please see [here](https://github.com/cbanack/comic-vine-scraper/blob/master/README.md) for details about the current status of this project**.
 
 -------------------
 
