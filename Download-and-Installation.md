@@ -28,3 +28,7 @@ You do not need to uninstall the older version before installing a new version.
 <BR/>**API KEY**
 
 Once you've finished installing the script, you can [obtain a free personal API key](http://api.comicvine.com) from the Comic Vine website.  **You'll need to provide this API key the first time you run Comic Vine Scraper.**
+
+<BR/>**HIGH DPI MONITORS**
+
+If you run you displays in high DPI mode (which is becoming more common with new, high resolution monitors), you may notice that Comic Vine Scraper's user interface seems tiny and/or squished together.   If you have this problem, read about [how to fix it here.](https://github.com/cbanack/comic-vine-scraper/wiki/Running-in-a-High-DPI-Environment).
