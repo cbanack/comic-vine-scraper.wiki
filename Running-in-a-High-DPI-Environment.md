@@ -28,7 +28,7 @@ Right-click on ComicRack.exe, and click on _Properties..._
 
 Choose the _Compatibility_ tab, and turn on the setting called _Override high DPI Scaling Behaviour_.
 
-Choose System (Enhanced) in the combo box.
+Choose _System (Enhanced)_ in the combo box.
 
 ![Picture of selecting the Override DPI Scaling setting](https://imgur.com/z6vj9DQ.png)
 
