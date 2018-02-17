@@ -28,4 +28,4 @@ But what if your comic **is** available on Comic Vine?  In that case, you can us
 
 This is easy.   Just go to your comic book's series page (i.e. its 'volume' page) on the Comic Vine website.   For example, if you are searching for the series 'Conan the Slayer', you'd go to [this page](https://comicvine.gamespot.com/conan-the-slayer/4050-92175/).
 
-Now copy the address of that page from your browser's URL bar, paste it into Comic Vine Scraper's search field, and click 'search'.  The scraper will now find the series you're looking for (and only that series.)    Another way to think of this is that you can always search for 'https://comicvine.gamespot.com/conan-the-slayer/4050-92175/' instead of searching for "Conan the Slayer".
+Now copy the address of that page from your browser's URL bar, paste it into Comic Vine Scraper's search field, and click 'search'.  The scraper will now find the series you're looking for (and only that series.)
