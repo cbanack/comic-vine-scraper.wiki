@@ -7,10 +7,10 @@ The **cvinfo** file must be a plain text file, like you would create with Notepa
 For example, if you have a folder that contains ONLY issues from "Detective Comics", you could add a **cvinfo** file with the following:
 
 ```
-http://www.comicvine.com/detective-comics/4050-18058/
+http://www.comicvine.gamespot.com/detective-comics/4050-18058/
 ```
 
-See that number "4050-18058" at the end?  That's the important part.  If that number doesn't start with "4050-", you've got the wrong Comic Vine page, and your **cvinfo** file isn't going to work!
+See that number "4050-18058" at the end?  That's the important part.  In fact, that's the only part we care about, so you can even omit all the other parts of the URL if you want.
 
 <BR/>
 ***
