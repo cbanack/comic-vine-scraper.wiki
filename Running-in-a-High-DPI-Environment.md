@@ -4,7 +4,7 @@ Perhaps the popup dialogs and buttons seem too small for the text, like this?
 
 ![Image of GDI window in high-DPI environment.](https://imgur.com/zxc6yu6.png)
 
-If so, odds are good that you are using a high DPI monitor.  In Windows Settings, the **Scale and Layout** of your display may be set to a size value higher than 100% (125% and 150% are common values.)
+If so, odds are good that you are using a high DPI monitor.  In Windows Settings, the **Scale and Layout** of your display may be set to a size value higher than 100% (125% and 150% are common.)
 
 Unfortunately, Comic Vine Scraper was written using an older Windows graphics library that does not always scale properly on modern monitors.  This is what causes the problem that you're seeing.
 
