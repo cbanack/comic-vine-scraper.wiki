@@ -24,7 +24,7 @@ If Comic Vine Scraper can't find your comic, it will ask you to provide it with 
 
 If this doesn't help, your next step is to look for your comic directly on the [Comic Vine website.](https://comicvine.gamespot.com/)  If it's not there, then there's nothing for Comic Vine Scraper to find.  At least now you know why the search isn't working...
 
-But what if your comic **is** available on Comic Vine?  In that case, you can use 'direct URL searching' to short-circuit Comic Vine Scraper's search feature and **force** it to find your comic.   
+But what if your comic **is** available on Comic Vine?  In that case, you can use 'direct URL searching' to short-circuit Comic Vine Scraper's search process and **force** it to find your comic.   
 
 This is easy.   Just go to your comic book's series page (i.e. its 'volume' page) on the Comic Vine website.   For example, if you are searching for the series 'Conan the Slayer', you'd go to [this page](https://comicvine.gamespot.com/conan-the-slayer/4050-92175/).
 
