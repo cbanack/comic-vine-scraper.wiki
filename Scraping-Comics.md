@@ -3,20 +3,21 @@
 Once you've added a few comics to ComicRack, there are a number of ways you can scrape those comics:
 
 1. Select one or more comic books.  
-1. Click on the Comic Vine Scraper icon (<img src='http://imgur.com/2z3MF.png'>) in the ComicRack toolbar.
+2. Click on the Comic Vine Scraper icon (<img src='http://imgur.com/2z3MF.png'>) in the ComicRack toolbar.
 
 -OR-
 
 1. Select one or more comic books.
-1. Right-click on them, and choose <i>Automation</i> -> <i>Comic Vine Scraper...</i> from the menu that appears.
+2. Right-click on them, and choose <i>Automation</i> -> <i>Comic Vine Scraper...</i> from the menu that appears.
 
 -OR-
 
 1. Select a single comic book.
-1. Choose <i>Edit</i> -> <i>Get Info...</i> from the ComicRack menu.   A window will appear, showing you some details about the comic.    
-1. Click on the "Comic Vine Scraper" button located at the bottom of this new window.
+2. Choose <i>Edit</i> -> <i>Get Info...</i> from the ComicRack menu.   A window will appear, showing you some details about the comic.    
+3. Click on the "Comic Vine Scraper" button located at the bottom of this new window.
 
 <BR/>
+
 <BR/>**WHAT IF I CAN'T FIND ONE OF MY COMICS?**
 
 If Comic Vine Scraper can't find your comic, it will notify you and ask you to provide different a different phrase to use to search for the comic.   Take a close look at the search phrase that it tried to use...are there spelling errors, or strange punctuation, or unnecessary words?  Try removing or changing the search to get rid of these problems, and the search might work better.
