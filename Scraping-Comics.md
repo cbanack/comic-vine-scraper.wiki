@@ -16,7 +16,7 @@ Once you've added a few comics to ComicRack, there are a number of ways you can 
 1. Choose <i>Edit</i> -> <i>Get Info...</i> from the ComicRack menu.   A window will appear, showing you some details about the comic.    
 1. Click on the "Comic Vine Scraper" button located at the bottom of this new window.
 
-
+<BR/>
 <BR/>**WHAT IF I CAN'T FIND ONE OF MY COMICS?**
 
 If Comic Vine Scraper can't find your comic, it will notify you and ask you to provide different a different phrase to use to search for the comic.   Take a close look at the search phrase that it tried to use...are there spelling errors, or strange punctuation, or unnecessary words?  Try removing or changing the search to get rid of these problems, and the search might work better.
