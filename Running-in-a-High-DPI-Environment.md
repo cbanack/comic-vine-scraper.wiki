@@ -34,4 +34,4 @@ Choose _System (Enhanced)_ in the combo box.
 
 Click _OK_, and that's it!  If ComicRack is running, you must close and exit it _completely_, including the taskbar icon.   (If you're not sure how to do this, just reboot your computer.)   
 
-Now the next time you run ComicRack and the Comic Vine Scraper, things should be sized more normally.
+The next time you run ComicRack and Comic Vine Scraper, things should be sized normally.
