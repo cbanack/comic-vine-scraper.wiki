@@ -20,9 +20,9 @@ Once you've added a few comics to ComicRack, there are a number of ways you can 
 
 <BR/>**WHAT IF I CAN'T FIND ONE OF MY COMICS?**
 
-If Comic Vine Scraper can't find your comic, it will ask you to provide it with a different search phrase so it can search again.   Take a close look at the search phrase that it just tried to use...are there spelling errors, or strange punctuation, or unnecessary words?  Try changing the search phrase to get rid of these problems.
+If Comic Vine Scraper can't find your comic, it will ask you to provide it with a different search phrase so it can search again.   Take a close look at the search phrase that it just tried to use ... are there spelling errors, or strange punctuation, or unnecessary words?  Try changing the search phrase to get rid of these problems.
 
-If this doesn't help, your next step is to look for your comic directly on the [Comic Vine website.](https://comicvine.gamespot.com/)  If it's not there, then there's nothing for Comic Vine Scraper to find, and at least now you know why the search isn't working...
+If this doesn't help, your next step is to look for your comic directly on the [Comic Vine website.](https://comicvine.gamespot.com/)  If it's not there, then there's nothing for Comic Vine Scraper to find.  At least now you know why the search isn't working...
 
 But what if your comic **is** available on Comic Vine?  In that case, you can use 'direct URL searching' to short-circuit Comic Vine Scraper's search feature and **force** it to find your comic.   
 
