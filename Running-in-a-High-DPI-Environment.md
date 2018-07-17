@@ -30,7 +30,9 @@ Choose the _Compatibility_ tab, and turn on the setting called _Override high DP
 
 Choose _System (Enhanced)_ in the combo box.
 
-![Picture of selecting the Override DPI Scaling setting](https://imgur.com/z6vj9DQ.png)
+![Picture of selecting the Override DPI Scaling setting](https://imgur.com/zZ1FvPT.png)
+
+![Picture of another thing](https://imgur.com/a/QZoTWJD.png)
 
 Click _OK_, and that's it!  If ComicRack is running, you must close and exit it _completely_, including the taskbar icon.   (If you're not sure how to do this, just reboot your computer.)   
 
