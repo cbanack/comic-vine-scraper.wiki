@@ -24,16 +24,17 @@ Right-click on ComicRack.exe, and click on _Properties..._
 
 ![Picture of right-clicking and clicking on Properties.](https://imgur.com/86o1n3R.png)
 
-## Step 3: Override DPI Scaling
+## Step 3: Change High DPI Settings
 
-Choose the _Compatibility_ tab, and turn on the setting called _Override high DPI Scaling Behaviour_.
+Choose the _Compatibility_ tab, and click on the button called _Change high DPI settings_.
 
-Choose _System (Enhanced)_ in the combo box.
+![Picture of the Change high DPI Settings button](https://imgur.com/zZ1FvPT.png)
 
-![Picture of selecting the Override DPI Scaling setting](https://imgur.com/zZ1FvPT.png)
+## Step 4:  Override Scaling Behavior
 
+Enable the checkbox called _Override high DPI scaling behavior_, and choose scaling performed by _System (Enhanced)_. 
 ![Picture of another thing](https://imgur.com/amRrAgC.png)
 
-Click _OK_, and that's it!  If ComicRack is running, you must close and exit it _completely_, including the taskbar icon.   (If you're not sure how to do this, just reboot your computer.)   
+Click _OK_, then click _OK_ again, and that's it!  If ComicRack is running, you must close and exit it _completely_, including the taskbar icon.   (If you're not sure how to do this, just reboot your computer.)   
 
 The next time you run ComicRack and Comic Vine Scraper, things should be sized normally.
