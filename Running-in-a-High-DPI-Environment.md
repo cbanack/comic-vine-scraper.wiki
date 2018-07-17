@@ -33,7 +33,8 @@ Choose the _Compatibility_ tab, and click on the button called _Change high DPI 
 ## Step 4:  Override Scaling Behavior
 
 Enable the checkbox called _Override high DPI scaling behavior_, and choose scaling performed by _System (Enhanced)_. 
-![Picture of another thing](https://imgur.com/amRrAgC.png)
+
+![Picture of the Override scaling behavior options](https://imgur.com/amRrAgC.png)
 
 Click _OK_, then click _OK_ again, and that's it!  If ComicRack is running, you must close and exit it _completely_, including the taskbar icon.   (If you're not sure how to do this, just reboot your computer.)   
 
