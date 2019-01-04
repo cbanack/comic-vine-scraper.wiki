@@ -100,7 +100,9 @@ IMPRINT=Maverick => Maverick
 ***
 ### MAX\_SEARCH\_RESULTS ###
 
-This sets the maximum number of search results that the scraper will pull down from Comic Vine when search for a comic book series.  The default value is 100, which should be fine for most purposes.   Increasing this value can cause the scraper to run more slowly as it will download many more (usually unhelpful) search results.  Setting this value lower than 100 does not make the scraper run any faster.
+This sets the maximum number of search results that the scraper will pull down from Comic Vine when search for a comic book series.  The default value is 100, which should be fine for most purposes.   
+
+Increasing this value can cause the scraper to run more slowly as it will download many more (usually unhelpful) search results.  Setting this value lower than 100 does not make the scraper run any faster.
 ```
 MAX_SEARCH_RESULTS=100
 ```
