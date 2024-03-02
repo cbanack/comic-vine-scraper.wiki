@@ -11,7 +11,7 @@
 1. [Additional Help & Bugs](https://github.com/cbanack/comic-vine-scraper/wiki/Additional-Help)
 1. [Change Logs & Old Releases](https://github.com/cbanack/comic-vine-scraper/wiki/Change-History)
 1. [Project Credits](https://github.com/cbanack/comic-vine-scraper/wiki/Credits)
-1. [Support this Project](https://github.com/cbanack/comic-vine-scraper/wiki/Support-the-Project)
+
 
 
 ***
