@@ -23,7 +23,7 @@ The scraper can use these CVDB tags to figure out which Comic Vine entry you cho
 
 There is also a special tag called "CVDBSKIP", which causes the scraper to ignore comics.  There are two ways you can add a CVDBSKIP tag to a comic scan:
 
-  1. Using ComicRack, type the word "CVDBSKIP" into the _Tags_ and _Notes_ for that comic. (Replace any previous CVDB tag that might already be there.)
+  1. Using ComicRackCE, type the word "CVDBSKIP" into the _Tags_ and _Notes_ for that comic. (Replace any previous CVDB tag that might already be there.)
   1. When you are scraping your comics, hold down the "Control" key and click the "Skip" button when the comic you want to CVDBSKIP comes up
 
 If you do this, Comic Vine Scraper will COMPLETELY IGNORE your comic from now on.  In other words, it will never try to scrape that comic ever again, even if you tell it to.  Of course, if you change your mind and decide you don't want this, all you need to do is remove the CVDBSKIP tag.
