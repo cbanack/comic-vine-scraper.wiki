@@ -1,21 +1,21 @@
 <BR/>**DOWNLOAD**
 
-Click **[here](https://bit.ly/cvs10101)** for the latest stable release of Comic Vine Scraper ([v1.0.101](https://github.com/cbanack/comic-vine-scraper/releases/tag/v1.0.101), 03-NOV-2021).
+Click **[here](https://bit.ly/cvs10102)** for the latest stable release of Comic Vine Scraper ([v1.0.102](https://github.com/cbanack/comic-vine-scraper/releases/tag/v1.0.102), 01-MAR-2024).
 
 Click **[here](https://github.com/cbanack/comic-vine-scraper/releases)** to download older releases.  Get notified of updates via [ATOM feed](https://github.com/cbanack/comic-vine-scraper/releases.atom) or [IFTTT](https://ifttt.com/recipes/301320-comic-vine-scraper-release-notification).
 
 <BR/>**INSTALLATION**
 
-Make sure you have the latest version of [ComicRack](http://comicrack.cyolito.com/downloads/comicrack) installed **before** you begin!
+Make sure you have the latest version of [ComicRackCE](https://github.com/maforget/ComicRackCE) installed **before** you begin!
 
   1. Download and save the latest Comic Vine Scraper '.crplugin' file (see above).
-  1. Close ComicRack if it is running.
+  1. Close ComicRackCE if it is running.
   1. Double-click on the downloaded '.crplugin' file.
 
 OR
 
   1. Download and save the latest Comic Vine Scraper '.crplugin' file.
-  1. Close and Restart ComicRack.
+  1. Close and Restart ComicRackCE.
   1. Use the menu to go to _Edit_ -> _Preferences..._ -> _Scripts_
   1. In the _Script Packages_ section, click on _Install_
   1. Choose the '.crplugin' file that you downloaded, then click _OK_.
