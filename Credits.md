@@ -1,6 +1,6 @@
 <h2>CREDITS</h2>
 
-All IronPython and .NET code for this project is written and maintained by <a href='http://comicrack.cyolito.com/forum/profile/userid-5321'>Cory Banack</a>.<br>
+All IronPython and .NET code for this project is written and maintained by <a href='https://github.com/cbanack'>Cory Banack</a>.<br>
 <br>
 Comic Vine Scraper is available in a number of languages:<br>
 <table><thead><th>English Translation</th><th> <a href='http://comicrack.cyolito.com/forum/profile/userid-5321'>Cory Banack</a></th></thead><tbody>
