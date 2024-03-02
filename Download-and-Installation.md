@@ -27,7 +27,7 @@ You do not need to uninstall the older version before installing a new version.
 
 <BR/>**API KEY**
 
-Once you've finished installing the script, you can [obtain a free personal API key](http://api.comicvine.com) from the Comic Vine website.  **You'll need to provide this API key the first time you run Comic Vine Scraper.**
+Once you've finished installing the script, you can [obtain a free personal API key](https://comicvine.gamespot.com/api/) from the Comic Vine website.  **You'll need to provide this API key the first time you run Comic Vine Scraper.**
 
 <BR/>**HIGH DPI MONITORS**
 
