@@ -1,6 +1,8 @@
 **GETTING MORE HELP**
 
-There's an excellent reddit community ([/r/comicrackusers](https://www.reddit.com/r/comicrackusers/)) with plenty of helpful people who may be able to answer some of your questions about ComicRackCE and the ComicVineScraper plugin.  A particularly good place to start is the thread for documents and plugin scripts, which is pinned to the top of that community's landing page.
+There's an excellent reddit community ([/r/comicrackusers](https://www.reddit.com/r/comicrackusers/)) with plenty of helpful people who may be able to answer some of your questions about ComicRackCE and the ComicVineScraper plugin.  
+
+A particularly good place to start is the [thread for documents and scripts](https://www.reddit.com/r/comicrackusers/comments/e0l28i/documents_and_scripts/), which you should find pinned to the top of that community's landing page.
 
 <BR>**FOUND A BUG?**
 
