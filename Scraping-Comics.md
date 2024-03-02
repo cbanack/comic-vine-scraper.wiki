@@ -1,9 +1,9 @@
 <BR/>**HOW TO SCRAPE YOUR COMICS**
 
-Once you've added a few comics to ComicRack, there are a number of ways you can scrape those comics:
+Once you've added a few comics to ComicRackCE, there are a number of ways you can scrape those comics:
 
 1. Select one or more comic books.  
-2. Click on the Comic Vine Scraper icon (<img src='http://imgur.com/2z3MF.png'>) in the ComicRack toolbar.
+2. Click on the Comic Vine Scraper icon (<img src='http://imgur.com/2z3MF.png'>) in the ComicRackCE toolbar.
 
 -OR-
 
@@ -13,7 +13,7 @@ Once you've added a few comics to ComicRack, there are a number of ways you can 
 -OR-
 
 1. Select a single comic book.
-2. Choose <i>Edit</i> -> <i>Get Info...</i> from the ComicRack menu.   A window will appear, showing you some details about the comic.    
+2. Choose <i>Edit</i> -> <i>Get Info...</i> from the ComicRackCE menu.   A window will appear, showing you some details about the comic.    
 3. Click on the "Comic Vine Scraper" button located at the bottom of this new window.
 
 <BR/>
